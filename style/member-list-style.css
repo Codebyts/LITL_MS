@@ -1,0 +1,34 @@
+table {
+    width: 90%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    font-size: 20px;
+    box-shadow: 0 0 0 0 var(--light-orange);
+}
+th{
+    background-color: var(--orange);
+}
+td{
+    background-color: var(--light-orange);
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+.check-box {
+    width: 25px;
+    height: 25px;
+    cursor: not-allowed;
+    accent-color: var(--orange); /* Color when checked */
+}
+
+.check-box:disabled {
+    opacity: 1;
+}
+
+.check-box:checked {
+    border: 2px solid var(--orange);
+    background-color: var(--orange); /* Green color when checked */
+    box-shadow: 0 0 5px 0 rgba(255, 136, 0, 0.5);
+}

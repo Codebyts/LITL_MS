@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 20px;
+}
+th{
+    background-color: var(--orange);
+}
+td{
+    background-color: var(--light-orange);
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    font-size: 2rem;
+    color: lightgray;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.rating input:checked ~ label,
+.rating label:hover,
+.rating label:hover ~ label {
+    color: yellowgreen;
+}
+main h2 {
+    display: block;
+    text-align: center;
+}
+.reviews {
+    border: 1px solid var(--orange);
+    border-radius: 8px;
+    width: 90%;
+    margin: 0px auto 30px auto;
+}
+.reviews h5 {
+    width: 100%;
+    border-bottom-left-radius: 7px;
+    border-bottom-right-radius: 7px;
+    background-color: var(--orange);
+    margin: 0px;
+    line-height: 20px;
+    text-align: right;
+    color: white;
+}
+.reviews p {
+    padding: 0px 10px;
+}
+.reviews p.review {
+    padding: 0px 10px;
+    text-indent: 50px;
+}
